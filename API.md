@@ -46,19 +46,13 @@ Example post message
 ### Example
 
 Use the following curl ctatement to make a command line request
-
  
 
     curl -H "Content-Type:application/json" \
      -H "Accept:application/json" \
      -H "Authorization: yourAuthorizationKey" \
-     -d '{ "context":"123", "version": "1.0.0", "name": "Explorer", "image":    "http://urlofyourbadge.com/testbadgeimage.png",\
-    "description": "Has displayed expertise in hand-made badge creation.", "criteria": "http://etec.hawaii.edu"}' \
- https://openbadgesapi.appspot.com/rest/badges
-
- 
-
- 
+     -d '{ "context":"123", "version": "1.0.0", "name": "Explorer", "image":    "http://urlofyourbadge.com/testbadgeimage.png",  "description": "Has displayed expertise in hand-made badge creation.", "criteria": "http://etec.hawaii.edu"}' \
+    https://openbadgesapi.appspot.com/rest/badges
 
 ## Retrieve Badge by Identifier
 
@@ -66,11 +60,12 @@ Use the following curl ctatement to make a command line request
 
 This method enables retrieving a badge by it's identifier.
 
-REST URL
-GET /rest/badges/badgeIdentifier/{badgeId}
+    REST URL
+    GET /rest/badges/badgeIdentifier/{badgeId}
+
 Parameters
 
-badgeId (mandatory) The identifier of the badge
+* badgeId (mandatory) The identifier of the badge
 Response
 
 {
