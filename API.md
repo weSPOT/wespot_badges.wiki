@@ -15,56 +15,54 @@ Parameters
 
 Except context all the others are based on Open Badge spec
 
-context (mandatory) Inquiry identifier
-version (mandatory) Badge version number
-name (mandatory) Badge name
-image (mandatory) URL to the badge image
-criteria (mandatory) Explanation of the criteria that leads to awarding the badge
+* context (mandatory) Inquiry identifier
+* version (mandatory) Badge version number
+* name (mandatory) Badge name
+* image (mandatory) URL to the badge image
+* criteria (mandatory) Explanation of the criteria that leads to awarding the badge
+
 Example post message
 
+    {
+      "context": "123",
+      "version": "1.0.0",
+      "name": "Explorer",
+      "image": "http://urlofyourbadge.com/testbadgeimage.png",
+      "description": "Has displayed expertise in hand-made badge creation.",
+      "criteria": "http://etec.hawaii.edu"
+    }
  
 
- {
-     "context": "123",
-     "version": "1.0.0",
-     "name": "Explorer",
-     "image": "http://urlofyourbadge.com/testbadgeimage.png",
-     "description": "Has displayed expertise in hand-made badge creation.",
-     "criteria": "http://etec.hawaii.edu"
- }
- 
+### Response
 
-Response
-
-HTTP/1.1 200 OK
-
-{
+    HTTP/1.1 200 OK
+    
+    {
      "id": "5001"
- }
+     }
 
  
 
-Example
+### Example
 
 Use the following curl ctatement to make a command line request
 
  
 
-curl -H "Content-Type:application/json" \
- -H "Accept:application/json" \
- -H "Authorization: yourAuthorizationKey" \
- -d '{ "context":"123", "version": "1.0.0", "name": "Explorer", "image": "http://urlofyourbadge.com/testbadgeimage.png",\
-
-"description": "Has displayed expertise in hand-made badge creation.", "criteria": "http://etec.hawaii.edu"}' \
+    curl -H "Content-Type:application/json" \
+     -H "Accept:application/json" \
+     -H "Authorization: yourAuthorizationKey" \
+     -d '{ "context":"123", "version": "1.0.0", "name": "Explorer", "image":    "http://urlofyourbadge.com/testbadgeimage.png",\
+    "description": "Has displayed expertise in hand-made badge creation.", "criteria": "http://etec.hawaii.edu"}' \
  https://openbadgesapi.appspot.com/rest/badges
 
  
 
  
 
-Retrieve Badge by Identifier
+## Retrieve Badge by Identifier
 
-Request
+### Request
 
 This method enables retrieving a badge by it's identifier.
 
