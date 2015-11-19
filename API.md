@@ -8,9 +8,9 @@ The Open Badge System provides the following API, through which other weSPOT com
 
 This method enables the creation of new badge.
 
-`REST URL`
-`POST /rest/badges`
-`Parameters`
+`REST URL
+POST /rest/badges
+Parameters`
 
 Except context all the others are based on Open Badge spec
 
