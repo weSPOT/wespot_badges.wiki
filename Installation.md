@@ -8,6 +8,5 @@ It is highly recommendable to install Eclipse and the [GAE plugin](https://devel
 
 **Main dependencies:**
 
-Jersey: https://jersey.java.net/
-
-ROME: http://rometools.github.io/rome/
+* Jersey: https://jersey.java.net/
+* ROME: http://rometools.github.io/rome/
